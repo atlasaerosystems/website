@@ -106,11 +106,18 @@ p { margin: 0 0 1em; }
 
 .hero {
   color: var(--white);
-  /* A sky that fades into the dark stratosphere. Replace with a photo later if you like. */
+  /* Aerial photo with a dark overlay so the white text stays readable. */
   background:
-    radial-gradient(ellipse at 80% 120%, rgba(242, 140, 0, 0.35), transparent 55%),
-    linear-gradient(180deg, #05070d 0%, #0d1b33 45%, #2b5a8c 100%);
+    linear-gradient(90deg, rgba(5, 7, 13, 0.82) 0%, rgba(5, 7, 13, 0.55) 55%, rgba(5, 7, 13, 0.25) 100%),
+    #0d1b33 url("images/hero-1920.webp") center 40% / cover no-repeat;
   padding: clamp(64px, 12vw, 140px) 0;
+}
+@media (max-width: 960px) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(5, 7, 13, 0.78) 0%, rgba(5, 7, 13, 0.6) 100%),
+      #0d1b33 url("images/hero-960.webp") center / cover no-repeat;
+  }
 }
 .hero .eyebrow { color: #ffb347; }
 .hero p.lead {
