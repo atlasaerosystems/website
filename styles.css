@@ -285,3 +285,7 @@ p { margin: 0 0 1em; }
 .site-footer a { color: #ffffff; }
 .site-footer a:hover { color: var(--orange); }
 .site-footer p { margin: 0; }
+.contact-list .contact-text {
+  font-size: clamp(1.1rem, 4.5vw, 1.35rem);
+  font-weight: 700;
+}
